@@ -7,7 +7,7 @@ import java.security.NoSuchAlgorithmException;
 import java.util.Base64;
 import java.util.Scanner;
 
-public class AES256CM{
+public class AES256GCM{
     private static final int GCM_TAG_LENGTH = 128;
     public static String SHA256_Module(String inputs){
         try {
