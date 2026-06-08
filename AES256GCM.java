@@ -67,11 +67,6 @@ public class AES256CM{
                     "Key must be exactly 32 ASCII characters."
             );
         }
-        if (AES_iv.length() != 12) {
-            throw new IllegalArgumentException(
-                    "IV must be exactly 12 ASCII characters."
-            );
-        }
         System.out.print("Enter Plaintext: ");
         String plaintext = scanner.nextLine();
         String ciphertext = encrypt(plaintext, AES_Key, AES_iv);
